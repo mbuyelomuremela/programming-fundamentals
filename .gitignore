@@ -1,3 +1,7 @@
+# ==========================================
+# Python
+# ==========================================
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +225,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# JavaScript / TypeScript
+# ==========================================
+node_modules/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# C++ (Compiled Binaries & Object Files)
+# ==========================================
+*.exe
+*.out
+*.app
+a.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.pdb
+*.dSYM/
+
+# ==========================================
+# IDEs & Operating Systems
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
